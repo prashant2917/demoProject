@@ -1,0 +1,7 @@
+2026-12-05 16:45:10.102 INFO  [main] com.app.Server - Starting application on port 8080
+2026-12-05 16:45:11.450 INFO  [db-pool-1] com.app.Database - Connected to PostgreSQL primary node
+2026-12-05 16:46:02.819 WARN  [http-nio-8080-exec-1] com.app.AuthController - Failed login attempt for user: jdoe (IP: 192.168.1.45)
+2026-12-05 16:47:15.004 ERROR [http-nio-8080-exec-3] com.app.PaymentService - Timeout waiting for gateway response after 5000ms
+java.net.SocketTimeoutException: Read timed out
+	at com.app.PaymentService.charge(PaymentService.java:142)
+2026-12-05 16:48:00.312 INFO  [scheduler-1] com.app.CleanupJob - Purged 124 expired session tokens

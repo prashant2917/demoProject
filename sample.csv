@@ -1,0 +1,10 @@
+id,first_name,last_name,email,role,active
+1,Aarav,Sharma,aarav.sharma@example.com,Engineer,true
+2,Priya,Nair,priya.nair@example.com,Designer,true
+3,Rohan,Mehta,rohan.mehta@example.com,Manager,false
+4,Ananya,Iyer,ananya.iyer@example.com,Analyst,true
+5,Vikram,Rao,vikram.rao@example.com,Support,true
+
+
+
+

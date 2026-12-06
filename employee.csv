@@ -1,0 +1,4 @@
+id,first_name,email,role,active
+1,Prashant,prashant@gmail.com,Engineer,true
+2,Sarika,sarika@gmail.com,Engineer,false
+3,Satish,satish@gmail.com,Analyst,true
