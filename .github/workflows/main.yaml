@@ -1,3 +1,11 @@
+name: Run Data Pipeline
+
+# REQUIRED: Defines when this workflow triggers
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:  # Adds a manual "Run workflow" button in GitHub UI
+
 jobs:
   run-pipeline:
     runs-on: ubuntu-latest
